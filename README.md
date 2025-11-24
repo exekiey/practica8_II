@@ -1,3 +1,24 @@
+# Ejercicio 1: Sonidos
+**VÍDEO**: https://youtu.be/8cvCXS_LKW0
+## PlayAudioOnCollisionWithPlayer.cs
+
+Script que reproduce un AudioClip asignado cuando el objeto al que está adjunto colisiona con otro GameObject que tiene una etiqueta específica.
+
+### Requisitos
+
+* Debe estar adjunto a un GameObject con un componente **AudioSource** y un **Collider**.
+
+### Configuración en el Inspector
+
+* **Audio Clip**: El clip de audio que se reproducirá una vez (PlayOneShot) al detectarse la colisión.
+
+### Lógica de Colisión
+
+El audio se reproduce solo si el objeto colisionado tiene la etiqueta (tag) **"cubo"**.
+
+# Ejercicio 2: Micrófono y cámara
+**VÍDEO**: https://youtu.be/AvgB5ELaEfo
+
 ## MicCaptureAndPlay.cs
 
 Script para la captura y reproducción de audio desde el micrófono en Unity, controlado mediante la entrada de teclado.
@@ -23,23 +44,7 @@ Otros scripts pueden suscribirse a estos eventos:
 
 ---
 
-## PlayAudioOnCollisionWithPlayer.cs
 
-Script que reproduce un AudioClip asignado cuando el objeto al que está adjunto colisiona con otro GameObject que tiene una etiqueta específica.
-
-### Requisitos
-
-* Debe estar adjunto a un GameObject con un componente **AudioSource** y un **Collider**.
-
-### Configuración en el Inspector
-
-* **Audio Clip**: El clip de audio que se reproducirá una vez (PlayOneShot) al detectarse la colisión.
-
-### Lógica de Colisión
-
-El audio se reproduce solo si el objeto colisionado tiene la etiqueta (tag) **"cubo"**.
-
----
 
 ## VibrateOnSound.cs
 
